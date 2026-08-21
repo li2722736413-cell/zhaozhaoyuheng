@@ -9,4 +9,4 @@ cover: /assets/images/idea-relationships.jpg
 featured: true
 ---
 
-好的关系，让人有空间回到自己。
+好的关系，让人有空间回到自己。亲密不是永远一致，而是在不同与靠近之间，仍能保留真实的表达。

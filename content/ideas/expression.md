@@ -9,4 +9,4 @@ cover: /assets/images/idea-expression.jpg
 featured: true
 ---
 
-表达不是占据空间，而是承认自己的感受也值得被听见。
+表达不是占据空间，而是承认自己的感受也值得被听见。它可以是一句诚实的话，也可以是一篇还未完成的文字。
