@@ -1,0 +1,272 @@
+[
+  {
+    "title": "选择",
+    "summary": "慢一点，未必就是错过。",
+    "date": "2025-08-01",
+    "category": "观念",
+    "tags": [
+      "选择",
+      "成长"
+    ],
+    "reading_time": "主题笔记",
+    "cover": "/assets/images/idea-choice.jpg",
+    "featured": true,
+    "slug": "choice",
+    "kind": "ideas",
+    "description": "慢一点，未必就是错过。",
+    "readingTime": "主题笔记",
+    "content": "选择并不总要立刻发生，等待也是生活的一部分。",
+    "url": "ideas/choice/"
+  },
+  {
+    "title": "独处",
+    "summary": "一个人，也可以过得丰盛。",
+    "date": "2025-08-01",
+    "category": "观念",
+    "tags": [
+      "独处",
+      "生活"
+    ],
+    "reading_time": "主题笔记",
+    "cover": "/assets/images/idea-solitude.jpg",
+    "featured": true,
+    "slug": "solitude",
+    "kind": "ideas",
+    "description": "一个人，也可以过得丰盛。",
+    "readingTime": "主题笔记",
+    "content": "独处不是世界撤走之后的空白，而是重新拥有自己的时间。",
+    "url": "ideas/solitude/"
+  },
+  {
+    "title": "关系",
+    "summary": "靠近不等于失去自己。",
+    "date": "2025-08-01",
+    "category": "观念",
+    "tags": [
+      "关系",
+      "边界"
+    ],
+    "reading_time": "主题笔记",
+    "cover": "/assets/images/idea-relationships.jpg",
+    "featured": true,
+    "slug": "relationships",
+    "kind": "ideas",
+    "description": "靠近不等于失去自己。",
+    "readingTime": "主题笔记",
+    "content": "好的关系，让人有空间回到自己。",
+    "url": "ideas/relationships/"
+  },
+  {
+    "title": "表达",
+    "summary": "说出自己，是一种温柔的勇敢。",
+    "date": "2025-08-01",
+    "category": "观念",
+    "tags": [
+      "表达",
+      "勇气"
+    ],
+    "reading_time": "主题笔记",
+    "cover": "/assets/images/idea-expression.jpg",
+    "featured": true,
+    "slug": "expression",
+    "kind": "ideas",
+    "description": "说出自己，是一种温柔的勇敢。",
+    "readingTime": "主题笔记",
+    "content": "表达不是占据空间，而是承认自己的感受也值得被听见。",
+    "url": "ideas/expression/"
+  },
+  {
+    "title": "生活",
+    "summary": "真实的改变，发生在平常日子里。",
+    "date": "2025-08-01",
+    "category": "观念",
+    "tags": [
+      "生活",
+      "日常"
+    ],
+    "reading_time": "主题笔记",
+    "cover": "/assets/images/idea-life.jpg",
+    "featured": true,
+    "slug": "life",
+    "kind": "ideas",
+    "description": "真实的改变，发生在平常日子里。",
+    "readingTime": "主题笔记",
+    "content": "很多改变没有声音，它们藏在每天按时吃饭、出门散步的时刻里。",
+    "url": "ideas/life/"
+  },
+  {
+    "title": "情绪",
+    "summary": "先听见它，再决定如何回应。",
+    "date": "2025-08-01",
+    "category": "观念",
+    "tags": [
+      "情绪",
+      "自我觉察"
+    ],
+    "reading_time": "主题笔记",
+    "cover": "/assets/images/idea-emotions.jpg",
+    "featured": true,
+    "slug": "emotions",
+    "kind": "ideas",
+    "description": "先听见它，再决定如何回应。",
+    "readingTime": "主题笔记",
+    "content": "情绪不是敌人，它常常比理智更早知道什么值得被照顾。",
+    "url": "ideas/emotions/"
+  },
+  {
+    "title": "不必急着原谅那个总是焦虑的自己",
+    "summary": "有些情绪不是敌人，它只是比我们更早知道，有一部分生活正在等待被照顾。",
+    "date": "2025-08-01",
+    "category": "情绪与自我",
+    "tags": [
+      "焦虑",
+      "自我照顾",
+      "情绪"
+    ],
+    "reading_time": "8 分钟",
+    "cover": "/assets/images/writing-anxiety.jpg",
+    "featured": true,
+    "slug": "not-rushing-to-forgive-anxious-self",
+    "kind": "writing",
+    "description": "有些情绪不是敌人，它只是比我们更早知道，有一部分生活正在等待被照顾。",
+    "readingTime": "8 分钟",
+    "content": "我曾经很擅长和焦虑对抗。它一出现，我就立刻开始安排：列下待办、查找答案、说服自己不要多想。\n\n但后来我慢慢发现，有些焦虑并不需要被立刻解决。它更像一位站在门口的人，想告诉你：这里有一部分生活，已经太久没有被好好看见。",
+    "url": "writing/not-rushing-to-forgive-anxious-self/"
+  },
+  {
+    "title": "《悉达多》里，我反复读到的一句话",
+    "summary": "一本书在不同的日子里，总会留下不同的句子。",
+    "date": "2025-07-29",
+    "category": "阅读笔记",
+    "tags": [
+      "阅读",
+      "悉达多"
+    ],
+    "reading_time": "3 分钟",
+    "cover": "/assets/images/archive-siddhartha.jpg",
+    "featured": true,
+    "slug": "siddhartha-note",
+    "kind": "archive",
+    "description": "一本书在不同的日子里，总会留下不同的句子。",
+    "readingTime": "3 分钟",
+    "content": "读到“智慧无法被传授”时，我停了很久。",
+    "url": "archive/siddhartha-note/"
+  },
+  {
+    "title": "亲密关系里，边界不是一道墙",
+    "summary": "好的边界不把人推远，它让靠近这件事终于变得轻松。",
+    "date": "2025-07-25",
+    "category": "关系与靠近",
+    "tags": [
+      "关系",
+      "边界",
+      "亲密"
+    ],
+    "reading_time": "6 分钟",
+    "cover": "/assets/images/writing-boundaries.jpg",
+    "featured": false,
+    "slug": "boundaries-are-not-walls",
+    "kind": "writing",
+    "description": "好的边界不把人推远，它让靠近这件事终于变得轻松。",
+    "readingTime": "6 分钟",
+    "content": "边界不是为了证明我们不需要谁，而是为了让每一次靠近都有选择。",
+    "url": "writing/boundaries-are-not-walls/"
+  },
+  {
+    "title": "人总是在离开之后，才开始辨认一座城市",
+    "summary": "一段关于离开与记忆的灵感碎片。",
+    "date": "2025-07-22",
+    "category": "灵感碎片",
+    "tags": [
+      "城市",
+      "离开"
+    ],
+    "reading_time": "1 分钟",
+    "cover": "/assets/images/archive-city.jpg",
+    "featured": false,
+    "slug": "city-after-leaving",
+    "kind": "archive",
+    "description": "一段关于离开与记忆的灵感碎片。",
+    "readingTime": "1 分钟",
+    "content": "离开之后，路名和黄昏才有了具体的形状。",
+    "url": "archive/city-after-leaving/"
+  },
+  {
+    "title": "在没有答案的日子里，先好好生活",
+    "summary": "当生活暂时无法向前，照顾好今天也许已经足够。",
+    "date": "2025-07-18",
+    "category": "成长手记",
+    "tags": [
+      "成长",
+      "生活",
+      "等待"
+    ],
+    "reading_time": "5 分钟",
+    "cover": "/assets/images/writing-no-answers.jpg",
+    "featured": false,
+    "slug": "live-without-answers",
+    "kind": "writing",
+    "description": "当生活暂时无法向前，照顾好今天也许已经足够。",
+    "readingTime": "5 分钟",
+    "content": "有些阶段不适合用力推进。先吃饭、睡觉、走一段路，把今天过完。",
+    "url": "writing/live-without-answers/"
+  },
+  {
+    "title": "《潮汐未至》第 12 章写作时的音乐",
+    "summary": "某个潮湿下午，反复播放的三首歌。",
+    "date": "2025-07-15",
+    "category": "创作记录",
+    "tags": [
+      "写作",
+      "音乐",
+      "潮汐未至"
+    ],
+    "reading_time": "2 分钟",
+    "cover": "/assets/images/archive-music.jpg",
+    "featured": false,
+    "slug": "chapter-twelve-music",
+    "kind": "archive",
+    "description": "某个潮湿下午，反复播放的三首歌。",
+    "readingTime": "2 分钟",
+    "content": "有时音乐不是背景，它替人物说出了她们还没有说的话。",
+    "url": "archive/chapter-twelve-music/"
+  },
+  {
+    "title": "潮汐未至",
+    "summary": "她离开一座熟悉的城市，试着在陌生的海边重新安排生活。",
+    "date": "2025-07-15",
+    "category": "长篇连载",
+    "tags": [
+      "离开",
+      "海边",
+      "重逢"
+    ],
+    "reading_time": "连载中",
+    "cover": "/assets/images/tide-not-arrived.jpg",
+    "featured": true,
+    "slug": "tide-not-arrived",
+    "kind": "stories",
+    "description": "她离开一座熟悉的城市，试着在陌生的海边重新安排生活。",
+    "readingTime": "连载中",
+    "content": "关于离开、重逢，以及那些终于可以不再解释的时刻。",
+    "url": "stories/tide-not-arrived/"
+  },
+  {
+    "title": "离开的人",
+    "description": "林岚抵达海边的第一天，房间里只有还没有拆开的纸箱。",
+    "date": "2025-07-15",
+    "category": "小说章节",
+    "tags": [
+      "潮汐未至",
+      "第一章"
+    ],
+    "cover": "/assets/images/tide-not-arrived.jpg",
+    "featured": false,
+    "readingTime": "7 分钟",
+    "story": "tide-not-arrived",
+    "slug": "01-leaving",
+    "kind": "chapter",
+    "content": "车停在旧房子门口的时候，海还没有露出来。\n\n林岚站在潮湿的风里，忽然想起自己离开时，并没有和谁郑重告别。她只是把钥匙放在桌上，关了灯，然后拖着一只很轻的箱子下楼。\n\n## 第一晚\n\n房子里有一张窄床、一盏发黄的灯，和一扇朝海的窗。她没有立刻打开纸箱，只坐在地上听了很久的风。",
+    "url": "stories/tide-not-arrived/01-leaving/"
+  }
+]
